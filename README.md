@@ -5,6 +5,7 @@
 I design and build production-grade **web data extraction engines**, **resilient Playwright browser automation agents**, **OpenAI-to-WordPress REST API publishing pipelines**, and **full-stack Next.js + TypeScript + Supabase SaaS applications**.
 
 [![Fiverr Storefront](https://img.shields.io/badge/Hire_Me_on_Fiverr-00b22d?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/karim_el_ghouat)
+[![Upwork Profile](https://img.shields.io/badge/Hire_Me_on_Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~015fb6105779e1d7af)
 [![GitHub](https://img.shields.io/badge/GitHub-karimelghouat-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karimelghouat)
 
 ---
@@ -54,3 +55,4 @@ I design and build production-grade **web data extraction engines**, **resilient
 ## 📬 Work With Me
 Need a custom web scraper (I provide a **free 20-row sample CSV/Excel extract** upfront!), a Playwright browser automation bot, an OpenAI-to-WordPress pipeline, or a Next.js + Supabase web application?
 - **Fiverr Storefront:** [fiverr.com/karim_el_ghouat](https://www.fiverr.com/karim_el_ghouat)
+- **Upwork Profile & Project Catalog:** [upwork.com/freelancers/~015fb6105779e1d7af](https://www.upwork.com/freelancers/~015fb6105779e1d7af)
